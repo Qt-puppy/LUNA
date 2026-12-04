@@ -1,0 +1,30 @@
+cd ~/LUNA
+
+cat << 'EOF' > .gitignore
+# Virtual environments & dependencies
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+frontend/node_modules/
+frontend/dist/
+
+# C++ / CMake build artifacts
+build/
+*.so
+*.dylib
+*.o
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Large planetary datasets & YOLO training runs (exceeds GitHub 100MB limit)
+*.raw
+data/
+runs/
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
+EOF
